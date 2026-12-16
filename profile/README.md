@@ -1,12 +1,8 @@
 <div align="center">
-
-<a href="https://www.renov-it.com">
-  <img src="./renov-it-logo.png" width="84" height="84" alt="Logo Renov-it" />
-</a>
-
+  
 # Renov-it · Ingénierie
-
-**L’ingénierie de vos projets, la maîtrise de votre gestion — & nos outils Open Source**
+  
+**L’ingénierie de vos projets, la maîtrise de votre gestion & nos outils Open Source**
 
 [![Site Web](https://img.shields.io/badge/Site%20Web-renov--it.com-0F172A?style=for-the-badge)](https://www.renov-it.com)
 [![Localisation](https://img.shields.io/badge/Montpellier-France-D97706?style=for-the-badge)](#)
